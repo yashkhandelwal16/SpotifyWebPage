@@ -1,0 +1,693 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Outfit:wght@100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+body {
+    background: #000000;
+    margin: 0;
+    padding: 0;
+}
+
+:root {
+    --color: #1d1919ab;
+}
+
+.navbar {
+    width: 210vh;
+    height: 10vh;
+    position: fixed;
+}
+
+.logo {
+    width: 40px;
+    position: relative;
+    top: 3vh;
+    left: 3vh;
+    filter: grayscale();
+}
+
+.sidebar {
+    border: none;
+    background-color: #0b0b0b;
+    width: 35vh;
+    height: 80.5vh;
+    position: fixed;
+    left: 1vh;
+    top: 10vh;
+    border-radius: 30px;
+}
+
+.mainbar {
+    border: none;
+    position: fixed;
+    width: 172vh;
+    position: relative;
+    left: 37.5vh;
+    top: 10vh;
+    height: 80.5vh;
+    background-color: var(--color);
+    border-radius: 30px;
+    overflow-y: scroll;
+    overflow-x: hidden;
+}
+
+.mainbar::-webkit-scrollbar {
+    width: 15px;
+}
+
+.mainbar::-webkit-scrollbar-track {
+    background: transparent;
+    border-radius: 10px;
+}
+
+.mainbar::-webkit-scrollbar-thumb {
+    background-color: #4c4c4c;
+}
+
+.mainbar::-webkit-scrollbar-thumb:hover {
+    background-color: #5d5d5d;
+}
+
+.footer {
+    width: 210vh;
+    height: 10vh;
+}
+
+.input {
+    position: fixed;
+    left: 37vw;
+    top: 1.8vh;
+    width: 32vw;
+    height: 6vh;
+    background-color: var(--color);
+    border-radius: 40px;
+    border: none;
+    font-size: 25px;
+
+}
+
+.input:hover {
+    background-color: rgb(36, 35, 35);
+}
+
+.searchlogo {
+    width: 2vw;
+    position: relative;
+    top: 2.5vh;
+    left: 36vw;
+}
+
+.searchlogo:hover {
+    color: aliceblue;
+}
+
+.homelogo1 {
+    border: none;
+    width: 3.2vw;
+    height: 6.5vh;
+    position: fixed;
+    left: 33.5vw;
+    bottom: 91.7vh;
+    background-color: var(--color);
+    border-radius: 50px;
+}
+
+.homelogo {
+    width: 8.5vh;
+    position: fixed;
+    right: 1287px;
+    bottom: 885px;
+}
+
+.homelogo1:hover {
+    background-color: rgb(36, 35, 35);
+}
+
+.ele1 {
+    width: 2.2vh;
+    position: fixed;
+    left: 82.5vw;
+    top: 4vh;
+    filter: brightness(70%);
+    transform: scale(95%);
+}
+
+.text {
+    font-size: 20px;
+    font-family: 'Outfit';
+    color: white;
+    position: fixed;
+    top: 0.8vw;
+    left: 84vw;
+    filter: brightness(70%);
+    transform: scale(97%);
+}
+
+.text:hover {
+    filter: brightness(100%);
+    transform: scale(100%);
+}
+
+.ele1:hover {
+    filter: brightness(100%);
+    transform: scale(100%);
+}
+
+.ele2 {
+    width: 3vh;
+    position: fixed;
+    top: 4vh;
+    left: 90vw;
+    filter: brightness(70%);
+    transform: scale(95%);
+}
+
+.ele3 {
+    width: 3vh;
+    position: fixed;
+    top: 4vh;
+    left: 93vw;
+    filter: brightness(70%);
+    transform: scale(95%);
+}
+
+.ele4 {
+    width: 4.5vh;
+    transform: scale(95%);
+    position: fixed;
+    left: 96vw;
+    top: 3vh;
+}
+
+.ele2:hover {
+    filter: brightness(100%);
+    transform: scale(100%);
+}
+
+.ele3:hover {
+    filter: brightness(100%);
+    transform: scale(100%);
+}
+
+.ele4:hover {
+    transform: scale(100%);
+}
+
+.premium {
+    border: none;
+    border-radius: 30px;
+    width: 20vh;
+    height: 4.5vh;
+    position: fixed;
+    top: 2.9vh;
+    left: 71.7vw;
+    text-align: center;
+    background-color: #ffffff;
+    transform: scale(97%);
+}
+
+.pr {
+    color: #000000;
+    font-size: 20px;
+    font-weight: bold;
+    font-family: 'Outfit';
+    position: relative;
+    top: -0.6vw;
+}
+
+.premium:hover {
+    transform: scale(100%);
+}
+
+.fixedpart {
+    width: 34.5vh;
+    height: 15vh;
+    border: none;
+    background-color: #121212;
+    position: fixed;
+    border-radius: 20px;
+
+}
+
+.remain {
+    width: 35vh;
+    height: 66vh;
+    border: none;
+    background-color: #0b0b0b;
+    border-radius: 20px;
+    position: relative;
+    top: 15vh;
+    overflow-y: scroll;
+    overflow-x: hidden;
+}
+
+.remain::-webkit-scrollbar {
+    width: 15px;
+}
+
+.remain::-webkit-scrollbar-track {
+    background: transparent;
+    border-radius: 10px;
+}
+
+.remain::-webkit-scrollbar-thumb {
+    background-color: #4c4c4c;
+}
+
+.remain::-webkit-scrollbar-thumb:hover {
+    background-color: #737373;
+}
+
+.fixedtext {
+    color: white;
+    font-weight: bold;
+    font-size: 20px;
+    font-family: 'Montserrat';
+    position: relative;
+    left: 1.2vw;
+    top: 0vh;
+}
+
+.b1 {
+    width: 5vw;
+    height: 5vh;
+    background-color: #262525;
+    border: none;
+    border-radius: 20px;
+    position: relative;
+    left: 10px;
+    top: -8vh;
+    font-size: 17px;
+    font-weight: bold;
+    font-family: 'Outfit';
+    color: white;
+}
+
+.b2 {
+    width: 5vw;
+    height: 5vh;
+    background-color: #262525;
+    border: none;
+    border-radius: 20px;
+    position: relative;
+    left: 10px;
+    top: -8vh;
+    font-size: 17px;
+    font-weight: bold;
+    font-family: 'Outfit';
+    color: white;
+}
+
+.b3 {
+    width: 5vw;
+    height: 5vh;
+    background-color: #262525;
+    border: none;
+    border-radius: 20px;
+    position: relative;
+    left: 10px;
+    top: -8vh;
+    font-size: 17px;
+    font-weight: bold;
+    font-family: 'Outfit';
+    color: white;
+}
+
+.b1:hover {
+    background-color: #2d2c2c;
+}
+
+.b2:hover {
+    background-color: #2d2c2c;
+}
+
+.b3:hover {
+    background-color: #2d2c2c;
+}
+
+.i1 {
+    width: 2.5vw;
+    height: 5.2vh;
+    border: none;
+    background-color: var(--color);
+    border-radius: 30px;
+    position: relative;
+    top: -5.5vh;
+    left: 11vw;
+}
+
+.i11 {
+    width: 1.2vw;
+    position: relative;
+    top: 1.2vh;
+    left: .6vw;
+}
+
+.i2 {
+    width: 2.5vw;
+    height: 5.2vh;
+    border: none;
+    background-color: var(--color);
+    border-radius: 30px;
+    position: relative;
+    top: -10.5vh;
+    left: 13.8vw;
+}
+
+.i22 {
+    width: 1.2vw;
+    position: relative;
+    top: 1.2vh;
+    left: .6vw;
+}
+
+.i1:hover {
+    background-color: #262525;
+}
+
+.i2:hover {
+    background-color: #262525;
+}
+
+.m1 {
+    position: relative;
+    top: .4vh;
+    border: none;
+    text-align: center;
+    font-family: 'Outfit';
+    font-size: 23px;
+    font-weight: bold;
+}
+
+.m6 {
+    position: relative;
+    top: .4vh;
+    border: none;
+    color: #ffffff;
+    background-color: #262525;
+    border-radius: 20px;
+    text-align: center;
+    font-family: 'Outfit';
+    font-size: 20px;
+    font-weight: bold;
+
+}
+
+.m2,
+.m3,
+.m4,
+.m5,
+.m7 {
+    font-size: 23px;
+    background-color: #262525;
+    color: #ffffff;
+    border: none;
+    text-align: center;
+    font-family: 'Outfit';
+    border-radius: 20px;
+}
+
+.M1 {
+    width: 3vw;
+    height: 4vh;
+    margin: 4px;
+    border: none;
+    background-color: #ffffff;
+    border-radius: 20px;
+    text-align: center;
+}
+
+.M6 {
+    width: 9vw;
+    height: 4vh;
+    margin: 4px;
+    border: none;
+    border-radius: 20px;
+    text-align: center;
+    background-color: #262525;
+}
+
+.M2,
+.M3,
+.M4,
+.M5,
+.M7 {
+    width: 5vw;
+    height: 4vh;
+    margin: 4px;
+    text-align: center;
+    border: none;
+    border-radius: 20px;
+    background-color: #262525;
+}
+
+.Mall {
+    position: fixed;
+    border: none;
+    background-color: #171717;
+    z-index: 2;
+    width: 79vw;
+    height: 6vh;
+    border-radius: 20px;
+    display: flex;
+    padding: 20px;
+}
+
+.M:hover {
+    background-color: #2d2c2c;
+}
+
+.j3 {
+    width: 2.5vw;
+    height: 5.2vh;
+    border: none;
+    background-color: var(--color);
+    border-radius: 30px;
+    position: relative;
+    top: 1vh;
+    left: 1vw;
+}
+
+.j1 {
+    width: 1.2vw;
+    position: relative;
+    top: 1.3vh;
+    left: .6vw;
+}
+
+.j3:hover {
+    background-color: #2d2c2c;
+}
+
+.j4 {
+    width: 8vw;
+    height: 4.9vh;
+    border: none;
+    border-radius: 30px;
+    position: relative;
+    top: -6.5vh;
+    left: 9.5vw;
+    transform: scale(90%);
+}
+
+.p1 {
+    color: white;
+    font-size: 23px;
+    font-family: 'Outfit';
+    position: relative;
+    top: .7vh;
+}
+
+.j2 {
+    width: 1.2vw;
+    position: relative;
+    top: -4.2vh;
+    left: 4.5vw;
+}
+
+.j4:hover {
+    transform: scale(100%);
+}
+
+.itemlist>div {
+    width: 16.5vw;
+    height: 8.5vh;
+    border: none;
+    position: relative;
+    top: -5vh;
+}
+
+.itemlist {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    padding: 10px;
+
+}
+
+h3 {
+    font-size: 23px;
+    color: white;
+    font-family: 'Roboto';
+    font-weight: 400;
+    position: relative;
+    top: -10vh;
+    left: 5vw;
+}
+
+h4 {
+    color: white;
+    font-size: 17px;
+    font-weight: 400;
+    font-family: 'Roboto';
+    position: relative;
+    top: -12vh;
+    left: 5vw;
+}
+
+.t {
+    width: 4vw;
+    border-radius: 10px;
+}
+
+.slides {
+    width: 80.8vw;
+    border: none;
+    background-color: #1a1a1a;
+    display: flex;
+    gap: 23px;
+    position: relative;
+    z-index: 1;
+    top: 9vh;
+    left: -vw;
+    height: 30vh;
+    display: grid;
+    grid-template-columns: auto auto auto;
+    justify-content: center;
+    align-items: center;
+    column-gap: 20;
+}
+
+.slide {
+    border: none;
+    height: 9vh;
+    width: 23vw;
+    background-color: #262525;
+}
+
+.playbutton {
+    width: 3.5vw;
+    position: relative;
+    top: -19vh;
+    left: 19vw;
+    z-index: -1;
+}
+
+.slide>h3 {
+    font-weight: bold;
+    font-family: 'Roboto';
+    font-size: 21px;
+    padding: 20px;
+}
+
+.slide:hover {
+    background-color: #313131;
+    z-index: 1;
+}
+
+.folder {
+    position: relative;
+    top: 10vh;
+    display: grid;
+    height:170vh;
+    grid-template-columns: auto;
+    row-gap: 8px;
+    object-fit: cover;
+}
+
+.contents {
+    height: 38vh;
+    display: flex;
+    align-items: end;
+    padding: 10px 10px;
+    position:relative;
+    top:-40vh;
+    overflow-y: hidden;
+    overflow-x: scroll;
+}
+
+.contents::-webkit-scrollbar{
+    width: 0;
+}
+
+.content {
+    width: 12vw;
+    height: 30vh;
+    border-radius: 15px;
+    margin: 5px;
+    justify-content: center;
+}
+.folder>h3{
+    font-size: 27px;
+    font-weight: 600;
+    font-family: 'Poppins';
+    position:relative;
+    left:1.5vw;
+    bottom:50px;
+}
+.h1{
+    top:10px;
+}
+.h2{
+    top:300px;
+}
+.h3{
+    top:570px;
+}
+.h4{
+    top:825px;
+}
+
+.c {
+    width: 10vw;
+    margin: 10px 10px;
+    display: inline-block;
+}
+
+.C {
+    width: 3.5vw;
+    display: inline-block;
+    position: relative;
+    top: -2vh;
+    left: 7vw;
+    opacity: 0;
+    transition: opacity 0.3s ease-in-out;
+}
+
+
+.content>h4 {
+    font-family: 'Poppins';
+    font-size: 15.5px;
+    position: relative;
+    left: 0.5vw;
+    top: -10vh;
+}
+
+.content:hover {
+    background-color: #2d2c2c;
+}
+
+.content:hover .C {
+    opacity: 1;
+}
+.k{
+    width:80.8vw;
+    object-fit: cover;
+}
+.l{
+    position:relative;
+    width:99.8vw;
+    height:9vh;
+    object-fit: cover;
+    top:9.8vh;
+    left:vw;
+}
+
